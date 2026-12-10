@@ -52,11 +52,11 @@ The three course packages successfully passed SCORM Cloud testing. The screensho
 
 #### HTML Fundamentals — SCORM Cloud report
 
-![HTML Fundamentals SCORM Cloud report](screenshots/html-scorm-report.webp)
+![HTML Fundamentals SCORM Cloud report](screenshots/HTML-Scorm-Report.png)
 
 #### CSS & Responsive Design — SCORM Cloud report
 
-![CSS & Responsive Design SCORM Cloud report](screenshots/css-responsive-scorm-report.webp)
+![CSS & Responsive Design SCORM Cloud report](screenshots/CSS-Scorm-Report.png)
 
 ## Run locally
 
