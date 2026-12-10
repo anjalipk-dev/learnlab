@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="LEARNLAB_COURSE_2"
+    version="1.0"
+    xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+    xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+
+  <organizations default="ORG_2">
+    <organization identifier="ORG_2">
+      <title>LearnLab - CSS &amp; Responsive Design</title>
+      <item identifier="ITEM_2" identifierref="LEARNLAB_RESOURCE_2">
+        <title>CSS &amp; Responsive Design</title>
+      </item>
+    </organization>
+  </organizations>
+
+  <resources>
+    <resource identifier="LEARNLAB_RESOURCE_2"
+        type="webcontent"
+        adlcp:scormtype="sco"
+        href="index.html">
+      <file href="favicon.svg" />
+      <file href="icons.svg" />
+      <file href="index.html" />
+      <file href="assets/index-BhD6_ASb.js" />
+      <file href="assets/index-CDsA7NxR.css" />
+    </resource>
+  </resources>
+</manifest>
